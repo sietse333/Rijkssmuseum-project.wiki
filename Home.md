@@ -1,6 +1,6 @@
 Welcome to my wiki. Here i wil show some sketches from my project
 
-![rijksss](https://user-images.githubusercontent.com/43068118/157270237-ee135113-f136-4a2d-90be-16882d3c77ac.png
+![rijksss](https://user-images.githubusercontent.com/43068118/157270237-ee135113-f136-4a2d-90be-16882d3c77ac.png)
 
 
 
